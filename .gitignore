@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+input/*.mp4
+input/*.mov
+yolov8n.pt
+output/annotated_video.mp4

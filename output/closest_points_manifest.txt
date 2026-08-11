@@ -1,0 +1,11 @@
+video             : 2160x3840 @ 29.92fps
+tracking input    : output/tracking_raw.csv
+vehicles reported : 26
+still approaching when clip ended : 8 of 26
+
+ASSUMPTIONS:
+  1. The camera is stationary for the duration of the clip.
+  2. Vehicles travel on a road plane the camera looks down on; vertical_travel_px shows how far each one actually descended.
+  3. A vehicle partially outside the frame is measured, not excluded.
+  4. A vehicle still approaching when the clip ends is reported at its last observed frame, flagged as still_approaching.
+  5. 'Closest' is resolved to the nearest frame (~33ms at 30fps); the true instant falls between frames.
