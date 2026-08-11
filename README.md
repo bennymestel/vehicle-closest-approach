@@ -120,7 +120,6 @@ distant vehicles at proportionally more compute.
 | `output/closest_points_manifest.txt` | Run summary and the assumptions in force |
 | `output/contact_sheet.png` | Every vehicle at its chosen frame, in one grid |
 | `output/annotated_video.mp4` | The clip with boxes drawn, turning orange at each vehicle's closest moment |
-| `output/plots/vehicle_<id>.png` | Bottom edge over time, chosen frame marked |
 
 ### `closest_points.csv`
 
@@ -151,14 +150,13 @@ rather than the result quietly pretending otherwise.
 
 ## Assumptions and limits
 
-Printed on every run and saved to the manifest:
+The full list is printed on every run and saved to the manifest. The ones not
+already covered above:
 
 1. The camera is stationary for the duration of the clip.
-2. Vehicles travel on a road plane the camera looks down on.
-3. A vehicle partially outside the frame is measured, not excluded.
-4. A vehicle still approaching when the clip ends is reported at its last
+2. A vehicle still approaching when the clip ends is reported at its last
    observed frame, flagged `still_approaching`.
-5. "Closest" resolves to the nearest frame — ~33ms at 30fps. The true instant
+3. "Closest" resolves to the nearest frame — ~33ms at 30fps. The true instant
    falls somewhere between two frames.
 
 Beyond those:
